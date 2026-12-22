@@ -3,7 +3,8 @@
 - full.js  
 - iconv-browser.js  
 - GBK_BIG5_UI.html  
-
+GBK_BIG5_UI.html 為舊版，基本功能依然都能用。  
+GBK_BIG5_offline.html 為新版，更新在 homepage 專案的 tools 目錄。  
 
 ## 以下只是說明檔案來源，可以跳過  
 full.js：  
