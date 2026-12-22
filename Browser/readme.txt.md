@@ -44,4 +44,4 @@ GBK_BIG5_UI.html：
 
 ## 可直接使用的線上網頁  
 neocities.org 是免費網站，目前是穩定的，但不保證長期能用  
-https://artting.neocities.org//tools//GBK_BIG5_UI  
+https://artting.neocities.org/tools/GBK_BIG5_UI  
